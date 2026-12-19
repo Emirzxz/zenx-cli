@@ -1,0 +1,1 @@
+export function showUsage(session) { const u = session.usage; console.log(`Session usage (reported by provider)\n  Prompt tokens:     ${u.prompt_tokens}\n  Completion tokens: ${u.completion_tokens}\n  Total tokens:      ${u.total_tokens}`); }
